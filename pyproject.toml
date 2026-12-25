@@ -44,7 +44,7 @@ tests = [
     "aioresponses==0.7.9",
 ]
 linting = [
-    "ruff==0.17.3",
+    "ruff==0.17.8",
     { include-group = "tests" },
 ]
 type_check = [
